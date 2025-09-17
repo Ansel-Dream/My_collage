@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apply Online — Collage</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-logo"></span>
+        <span class="brand-name">Collage</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="team.html">Team</a>
+        <a href="fees.html">Fee</a>
+        <a href="hostel.html">Hostel</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="toggle" aria-label="Toggle theme">☾</button>
+        <a href="apply.html" class="btn primary">Apply Online</a>
+        <button id="menuToggle" class="toggle menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Apply Online</h1>
+    <p class="subtitle">Fill the form below to submit your application. You can pre-select a course from the Courses page.</p>
+    <div class="card">
+      <div class="card-body">
+        <form id="applyForm" class="grid form-row">
+          <div class="form-row two">
+            <div>
+              <label class="label" for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" class="input" placeholder="Your name" required />
+            </div>
+            <div>
+              <label class="label" for="applyCourse">Course</label>
+              <select id="applyCourse" name="applyCourse" class="input" required></select>
+            </div>
+          </div>
+          <div class="form-row two">
+            <div>
+              <label class="label" for="email">Email</label>
+              <input type="email" id="email" name="email" class="input" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label class="label" for="phone">Phone</label>
+              <input id="phone" name="phone" class="input" placeholder="03xx-xxxxxxx" required />
+            </div>
+          </div>
+          <div>
+            <label class="label" for="message">Message</label>
+            <textarea id="message" name="message" rows="4" class="input" placeholder="Optional"></textarea>
+          </div>
+          <div class="notice" id="applyNotice"></div>
+          <div>
+            <button class="btn primary" type="submit">Submit Application</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>© 2025 Collage. All rights reserved.</div>
+      <div style="display:flex;gap:12px">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html">Apply</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collage — Modern Dark Theme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-logo"></span>
+        <span class="brand-name">Collage</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="team.html">Team</a>
+        <a href="fees.html">Fee</a>
+        <a href="hostel.html">Hostel</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="toggle" aria-label="Toggle theme">☾</button>
+        <a href="apply.html" class="btn primary">Apply Online</a>
+        <button id="menuToggle" class="toggle menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">Admissions Open <span class="kbd">Fall 2025</span></span>
+          <h1>Empowering Futures with a Cutting-edge, Modern Campus</h1>
+          <p class="subtitle">Discover market-ready programs, expert faculty, and inclusive student life. A premium dark theme experience that feels modern and delightful.</p>
+          <div class="hero-cta">
+            <a href="apply.html" class="btn primary">Apply Now</a>
+            <a href="courses.html" class="btn">Explore Courses</a>
+          </div>
+          <div class="stats" style="margin-top:16px">
+            <div class="card"><div class="card-body"><div class="card-title">10k+</div><div class="card-meta">Alumni network</div></div></div>
+            <div class="card"><div class="card-body"><div class="card-title">95%</div><div class="card-meta">Employment rate</div></div></div>
+            <div class="card"><div class="card-body"><div class="card-title">50+</div><div class="card-meta">Industry partners</div></div></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="gridlines"></div>
+          <div class="orb"></div>
+          <div class="caption">State-of-the-art campus with modern labs and collaborative spaces.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Popular Courses</h2>
+      <div id="coursesGrid" class="grid courses-grid" data-limit="3"></div>
+    </section>
+
+    <section class="container section">
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr))">
+        <div class="card"><div class="card-body"><div class="card-title">Scholarships</div><div class="card-meta">Merit-based awards up to 100% tuition waiver.</div></div></div>
+        <div class="card"><div class="card-body"><div class="card-title">Industry Linkages</div><div class="card-meta">Internships & placements with top companies.</div></div></div>
+        <div class="card"><div class="card-body"><div class="card-title">Modern Labs</div><div class="card-meta">State-of-the-art computing and innovation spaces.</div></div></div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>What Students Say</h2>
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr))">
+        <div class="card"><div class="card-body"><div class="card-title">“Best decision ever.”</div><div class="card-meta">Great faculty and projects helped me land a top job.</div></div></div>
+        <div class="card"><div class="card-body"><div class="card-title">“Modern & practical.”</div><div class="card-meta">Curriculum aligned with industry skills I actually use.</div></div></div>
+        <div class="card"><div class="card-body"><div class="card-title">“Supportive culture.”</div><div class="card-meta">Clubs and events made my journey memorable.</div></div></div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="cta-banner">
+        <div class="card-title">Ready to start your journey?</div>
+        <div class="card-meta">Admissions are now open. Secure your seat today.</div>
+        <div><a href="apply.html" class="btn primary">Apply Now</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>© 2025 Collage. All rights reserved.</div>
+      <div style="display:flex;gap:12px">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html">Apply</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
+!

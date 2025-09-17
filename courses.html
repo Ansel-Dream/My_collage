@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses — Collage</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-logo"></span>
+        <span class="brand-name">Collage</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="team.html">Team</a>
+        <a href="fees.html">Fee</a>
+        <a href="hostel.html">Hostel</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="toggle" aria-label="Toggle theme">☾</button>
+        <a href="apply.html" class="btn primary">Apply Online</a>
+        <button id="menuToggle" class="toggle menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <h1>Courses</h1>
+    <p class="subtitle">Programs designed with industry to make you job-ready.</p>
+    <div class="grid" style="grid-template-columns: 1fr; gap:12px; margin:10px 0 18px">
+      <div class="form-row two">
+        <input id="courseSearch" class="input" placeholder="Search by name, keyword..." />
+        <div class="form-row two">
+          <select id="courseLevel" class="input">
+            <option value="">All Levels</option>
+            <option>Undergraduate</option>
+            <option>Diploma</option>
+          </select>
+          <select id="courseMode" class="input">
+            <option value="">Any Mode</option>
+            <option>On Campus</option>
+            <option>Hybrid</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div id="coursesGrid" class="grid courses-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>© 2025 Collage. All rights reserved.</div>
+      <div style="display:flex;gap:12px">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html">Apply</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
+
